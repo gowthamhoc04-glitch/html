@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Facebook</title>
+        <style>
+            *{ margin: 0;
+               padding: 0;
+               box-sizing: border-box;
+               font-family: sans-serif;
+             }
+            .container{
+                height: 90vh;
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+             }
+             footer{
+                height: 10vh;
+                padding: 10px;
+                font-size: small;
+                
+             }
+             .left{ 
+                display: grid;
+                grid-template-columns: 1fr 2fr;
+
+             }
+             .right{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+             }
+             input { 
+                width: 500px;
+                border-radius: 15px;
+                padding:15px;
+                margin-bottom: 20px;
+                border: 1px solid lightslategray;
+             }
+             button{
+                width: 500px;
+                border-radius: 25px;
+                padding:10px;
+                margin-bottom: 25px;
+             }
+             .logo{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 35px;
+
+             }
+             .logo img {
+                width: 60px;
+             }
+             .image{
+                height: 90vh;
+            }
+             .image img {
+                width: 100%;
+                height: 100%;
+               
+                
+             }
+             h1 { line-height: 70px;
+                  font-size: 70px;
+                  font-weight: 600;
+            }
+            .right img { 
+                width: 60px;
+            }
+            h3{
+                margin: right 600px;
+            }
+            .login{
+                margin-right:370px;
+                margin-bottom: 30px;
+        
+            }
+            .fp{
+                border: none;
+                background-color: white;
+                font-weight: 600;
+            }
+            .login-button{
+                background-color: rgb(0, 100, 224);
+                border: none;
+                color: white;
+                font-weight: 600;
+            }
+            .cr{
+                background-color: white;
+                color: rgb(0, 100, 224);
+                border:1px solid rgb(0, 100, 224);
+                margin-top: 20px;
+
+            }
+            a {
+                color: gray;
+                text-decoration: none;
+            }
+            .link-1 {
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+            }
+            .link-2 {
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+            }
+            .link-3 {
+                display: flex;
+                justify-content: center;
+                gap: 25px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="left">
+                <div class="logo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHdxqvC6ycgnQzWZu6i8GgonJZY_5ptmntd3f2txAYuw&s=10" alt="">
+                    <h1>Explore the things <span style="color: rgb(24, 119, 242);">you love</span>.</h1>
+                </div>
+                <div class="image">
+                    <img src="https://static.xx.fbcdn.net/rsrc.php/y0/r/U45qBJmWVHU.webp" alt="">
+                </div>
+            </div>
+            <div class="right">
+                <div class="login"><h5>Log in to Facebook</h5></div>
+                <input type="text" placeholder="Email address ot mobile number"> 
+                <input type="password" placeholder="Password">
+                <button class="login-button" >Log in</button>
+                <button class="fp"  >Forgotten password? </button>
+                <button class="cr" >Create new account</button>
+                <img src="https://1000logos.net/wp-content/uploads/2021/10/Meta-Logo.png" alt="">             
+            </div>
+        </div>
+        <footer>
+            <div class="link-1">
+                <a href="http://">English (UK)</a>
+                <a href="http://">தமிழ்</a>
+                <a href="http://">తెలుగు</a>
+                <a href="http://">ಕನ್ನಡ</a>
+                <a href="http://">اردو</a>
+                <a href="http://">हिन्दी</a>
+                <a href="http://">മലയാളം</a>
+                <a href="http://">More languages…</a>
+            </div>
+            <div class="link-2">
+                <a href="http://">Sign up</a>
+                <a href="http://">Log in</a>
+                <a href="http://">Messenger</a>
+                <a href="http://">Facebook Lite</a>
+                <a href="http://">Video</a>
+                <a href="http://">Meta Pay</a>
+                <a href="http://">Meta Store</a>
+                <a href="http://">Meta Quest</a>
+                <a href="http://">Ray-Ban Meta</a>
+                <a href="http://">Meta AI</a>
+                <a href="http://">Instagram</a>
+                <a href="http://">Threads</a>
+                <a href="http://">Privacy Policy</a>
+            </div>
+            <div class="link-3">
+                <a href="http://">Privacy Centre</a>
+                <a href="http://">About</a>
+                <a href="http://">Create ad</a>
+                <a href="http://">Create Page</a>
+                <a href="http://">Developers</a>
+                <a href="http://">Careers</a>
+                <a href="http://">Cookies</a>
+                <a href="http://">AdChoices</a>
+                <a href="http://">Terms</a>
+                <a href="http://">Help</a>
+                <a href="http://">Contact uploading and non-users</a>
+          </div>
+          <a href="http://">Meta © 2026</a>
+        </footer>
+        
+        
+    </body>
+    </html>
